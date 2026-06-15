@@ -1,4 +1,4 @@
-# Outdoor ROS Unmanned Vehicle Race
+# Outdoor ROS2 Unmanned Vehicle Race
 
 ROS2-based autonomous racecar workspace for the Outdoor ROS Unmanned Vehicle Race in the 19th National Undergraduate Intelligent Vehicle Competition.
 
